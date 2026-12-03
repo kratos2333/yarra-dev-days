@@ -1,10 +1,13 @@
+server:
+  port: 0
+
 spring:
-  docker:
-    compose:
-      enabled: false
   mvc:
     apiversion:
       default: 1
+  docker:
+    compose:
+      enabled: false
   http:
     serviceclient:
       github:
@@ -25,8 +28,13 @@ spring:
         speech: none
         transcription: none
       moderation: none
+  datasource:
+    driver-class-name: org.postgresql.Driver
+
 management:
   tracing:
+    sampling:
+      probability: 1.0
     export:
       enabled: false
   otlp:
@@ -37,11 +45,16 @@ management:
     export:
       otlp:
         enabled: false
+  observations:
+    enable:
+      spring.security: false
+
 gg:
   jte:
     development-mode: false
     use-precompiled-templates: true
     trim-control-structures: true
+
 yarradev:
   today: 2026-10-01
   cfp:

@@ -1,5 +1,7 @@
 server:
-  port: 8080
+  # Finished app uses 8090 so a learner's in-progress app can stay on 8080.
+  port: 8090
+
 spring:
   application:
     name: yarradev
@@ -8,10 +10,13 @@ spring:
       enabled: true
   mvc:
     apiversion:
+      # Clients that send no version still get version 1.
       default: 1
   docker:
     compose:
+      # Start Postgres and Grafana, but do not stop them when this app exits.
       lifecycle-management: start-only
+      # `up` even when one service is already running, so a later service still starts.
       start:
         skip: never
   http:
@@ -23,9 +28,15 @@ spring:
         read-timeout: 5s
   ai:
     openai:
+      # Ask the Desk needs a key. Without one the app still starts and the widget says so.
+      # Without OPENAI_API_KEY the placeholder is not a real credential.
+      # Ask the Desk treats "missing" and "sk-test-not-real" as not set up.
+      # The client still needs a non-blank value so the application can start.
       api-key: ${OPENAI_API_KEY:sk-test-not-real}
       chat:
         model: gpt-6-luna
+        # gpt-6-luna cannot mix reasoning with tool calls on /v1/chat/completions,
+        # the only OpenAI API Spring AI 2.0 uses.
         reasoning-effort: none
     model:
       embedding: none
@@ -36,10 +47,20 @@ spring:
       moderation: none
   datasource:
     driver-class-name: org.postgresql.Driver
+
+management:
+  tracing:
+    sampling:
+      probability: 1.0
+  observations:
+    enable:
+      spring.security: false
+
 gg:
   jte:
     development-mode: true
     trim-control-structures: true
+
 yarradev:
   # Demo "today", so the call for papers stays open after the real close date.
   # The time of day stays real. Remove this line to use the real date.

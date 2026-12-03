@@ -7,6 +7,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.Future;
 
+import io.micrometer.context.ContextExecutorService;
 
 import org.jspecify.annotations.Nullable;
 import org.slf4j.Logger;
@@ -45,7 +46,7 @@ public class GitHubSync {
 			case ONE_AT_A_TIME -> onGitHub.stream().map(speaker -> refresh(speaker, stats)).toList();
 			case VIRTUAL_THREADS -> {
 				List<Future<Outcome>> futures;
-				try (ExecutorService executor = Executors.newVirtualThreadPerTaskExecutor()) {
+				try (ExecutorService executor = ContextExecutorService.wrap(Executors.newVirtualThreadPerTaskExecutor())) {
 					futures = onGitHub.stream().map(speaker -> executor.submit(() -> refresh(speaker, stats))).toList();
 				}
 				yield futures.stream().map(Future::resultNow).toList();
