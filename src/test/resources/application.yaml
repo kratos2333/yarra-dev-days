@@ -1,0 +1,16 @@
+spring:
+  docker:
+    compose:
+      enabled: false
+management:
+  tracing:
+    export:
+      enabled: false
+  otlp:
+    metrics:
+      export:
+        enabled: false
+  logging:
+    export:
+      otlp:
+        enabled: false
