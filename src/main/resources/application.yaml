@@ -10,3 +10,7 @@ spring:
         skip: never
   datasource:
     driver-class-name: org.postgresql.Driver
+gg:
+  jte:
+    development-mode: true
+    trim-control-structures: true
