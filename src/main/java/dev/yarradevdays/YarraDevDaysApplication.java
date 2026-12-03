@@ -11,6 +11,8 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.boot.context.properties.ConfigurationPropertiesScan;
 import org.springframework.context.annotation.Bean;
+import org.springframework.data.jdbc.core.dialect.JdbcDialect;
+import org.springframework.data.jdbc.core.dialect.JdbcPostgresDialect;
 
 @SpringBootApplication
 @ConfigurationPropertiesScan
@@ -36,6 +38,12 @@ public class YarraDevDaysApplication {
 		}
 		long days = ChronoUnit.DAYS.between(LocalDate.now(real), today);
 		return Clock.offset(real, Duration.ofDays(days));
+	}
+
+	@Bean
+	JdbcDialect jdbcDialect() {
+		// Spring Data AOT needs the dialect at build time, before a connection exists.
+		return JdbcPostgresDialect.INSTANCE;
 	}
 
 }
