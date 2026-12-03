@@ -1,0 +1,6 @@
+# Allowlist: the image build only receives the wrapper, the pom, and src/main.
+*
+!mvnw
+!.mvn/
+!pom.xml
+!src/main/

@@ -1,0 +1,5 @@
+# ./mvnw spring-boot:run -Dspring-boot.run.profiles=performance
+spring:
+  datasource:
+    # Boot 4.1: borrow a pooled connection at the first SQL statement, not when the transaction opens.
+    connection-fetch: lazy

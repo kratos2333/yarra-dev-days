@@ -1,0 +1,30 @@
+# Public-site profile: SPRING_PROFILES_ACTIVE=prod
+# The host supplies SPRING_DATASOURCE_URL, SPRING_DATASOURCE_USERNAME, SPRING_DATASOURCE_PASSWORD.
+# Set OPENAI_API_KEY if the chat should answer. Without it the widget says it is not set up.
+
+server:
+  port: ${PORT:8080}
+  forward-headers-strategy: framework
+
+gg:
+  jte:
+    development-mode: false
+    use-precompiled-templates: true
+
+management:
+  tracing:
+    export:
+      enabled: false
+  otlp:
+    metrics:
+      export:
+        enabled: false
+  logging:
+    export:
+      otlp:
+        enabled: false
+
+yarradev:
+  demo:
+    # 4:00 AM Australia/Melbourne. Visitors share the demo logins, so the sample data is restored nightly.
+    reset-cron: "0 0 4 * * *"

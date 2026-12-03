@@ -1,0 +1,1221 @@
+{
+  "conference": {
+    "name": "Yarra Dev Days 2027",
+    "city": "Melbourne",
+    "venue": "Flinders Wharf Hall",
+    "timeZone": "Australia/Melbourne",
+    "startsOn": "2027-11-16",
+    "endsOn": "2027-11-18",
+    "cfpOpensAt": "2026-07-01T09:00",
+    "cfpClosesAt": "2027-08-15T23:59"
+  },
+  "speakers": [
+    {
+      "name": "Harper Quinn",
+      "email": "harperq@example.com",
+      "jobTitle": "Staff Engineer",
+      "company": "Lantern & Co",
+      "bio": "Harper keeps Lantern's Spring services small enough to explain on a whiteboard.",
+      "githubUsername": "harperq",
+      "avatarUrl": "/images/speakers/harperq.svg"
+    },
+    {
+      "name": "Soren Blake",
+      "email": "sorenblake@example.com",
+      "jobTitle": "Principal Engineer",
+      "company": "Wharfline",
+      "bio": "Soren measures startup time the way other people measure coffee.",
+      "githubUsername": "sorenblake",
+      "avatarUrl": "/images/speakers/sorenblake.svg"
+    },
+    {
+      "name": "Amira Solano",
+      "email": "amirasolano@example.com",
+      "jobTitle": "Developer Advocate",
+      "company": "Gumleaf Labs",
+      "bio": "Amira writes the guides Gumleaf wishes its tools shipped with.",
+      "githubUsername": "amirasolano",
+      "avatarUrl": "/images/speakers/amirasolano.svg"
+    },
+    {
+      "name": "Theo March",
+      "email": "theomarch@example.com",
+      "jobTitle": "Workshop Lead",
+      "company": "Tramway Systems",
+      "bio": "Theo teaches JDBC to people who have only ever seen an ORM.",
+      "githubUsername": "theomarch",
+      "avatarUrl": "/images/speakers/theomarch.svg"
+    },
+    {
+      "name": "Nia Okonkwo",
+      "email": "niaokonkwo@example.com",
+      "jobTitle": "JVM Engineer",
+      "company": "Southbank Grid",
+      "bio": "Nia reads JDK release notes so her team does not have to.",
+      "githubUsername": "niaokonkwo",
+      "avatarUrl": "/images/speakers/niaokonkwo.svg"
+    },
+    {
+      "name": "Jules Perrin",
+      "email": "julesperrin@example.com",
+      "jobTitle": "AI Platform Lead",
+      "company": "Nightjar Analytics",
+      "bio": "Jules builds assistants that have to cite the row they used.",
+      "githubUsername": "julesperrin",
+      "avatarUrl": "/images/speakers/julesperrin.svg"
+    },
+    {
+      "name": "Keiko Watanabe",
+      "email": "keikowatanabe@example.com",
+      "jobTitle": "Security Engineer",
+      "company": "Saltpan Hosting",
+      "bio": "Keiko has migrated more security filter chains than she planned to.",
+      "githubUsername": "keikowatanabe",
+      "avatarUrl": "/images/speakers/keikowatanabe.svg"
+    },
+    {
+      "name": "Rowan Hale",
+      "email": "rowanhale@example.com",
+      "jobTitle": "Engineering Manager",
+      "company": "Paperbark Cloud",
+      "bio": "Rowan manages the team that owns Paperbark's oldest Java service.",
+      "githubUsername": "rowanhale",
+      "avatarUrl": "/images/speakers/rowanhale.svg"
+    },
+    {
+      "name": "Leila Farouk",
+      "email": "leilafarouk@example.com",
+      "jobTitle": "API Designer",
+      "company": "Merri Systems",
+      "bio": "Leila retires API versions without sending a dramatic email.",
+      "githubUsername": "leilafarouk",
+      "avatarUrl": "/images/speakers/leilafarouk.svg"
+    },
+    {
+      "name": "Owen Briggs",
+      "email": "owenbriggs@example.com",
+      "jobTitle": "SRE",
+      "company": "Cobalt Tram",
+      "bio": "Owen likes a trace that fits on one screen.",
+      "githubUsername": "owenbriggs",
+      "avatarUrl": "/images/speakers/owenbriggs.svg"
+    },
+    {
+      "name": "Chiara Benedetti",
+      "email": "chiarabenedetti@example.com",
+      "jobTitle": "Staff Engineer",
+      "company": "Wattleforge",
+      "bio": "Chiara prefers records to classes that only hold data.",
+      "githubUsername": "chiarabenedetti",
+      "avatarUrl": "/images/speakers/chiarabenedetti.svg"
+    },
+    {
+      "name": "Malik Adewale",
+      "email": "malikadewale@example.com",
+      "jobTitle": "Platform Engineer",
+      "company": "Riverbend Pay",
+      "bio": "Malik turned null checks on for forty services and lived.",
+      "githubUsername": "malikadewale",
+      "avatarUrl": "/images/speakers/malikadewale.svg"
+    },
+    {
+      "name": "Ingrid Solberg",
+      "email": "ingridsolberg@example.com",
+      "jobTitle": "Performance Engineer",
+      "company": "Docklight",
+      "bio": "Ingrid keeps a profiler tab open next to her mail.",
+      "githubUsername": "ingridsolberg",
+      "avatarUrl": "/images/speakers/ingridsolberg.svg"
+    },
+    {
+      "name": "Hugo Castell",
+      "email": "hugocastell@example.com",
+      "jobTitle": "Backend Engineer",
+      "company": "Loopglass",
+      "bio": "Hugo likes event logs more than most people admit.",
+      "githubUsername": "hugocastell",
+      "avatarUrl": "/images/speakers/hugocastell.svg"
+    },
+    {
+      "name": "Mei-Lin Zhou",
+      "email": "meilinzhou@example.com",
+      "jobTitle": "Tech Lead",
+      "company": "Kitewharf",
+      "bio": "Mei-Lin splits modules before anyone says the word microservices.",
+      "githubUsername": "meilinzhou",
+      "avatarUrl": "/images/speakers/meilinzhou.svg"
+    },
+    {
+      "name": "Callum Fraser",
+      "email": "callumfraser@example.com",
+      "jobTitle": "Data Engineer",
+      "company": "Ambertram",
+      "bio": "Callum builds the pipelines behind Ambertram's support desk.",
+      "githubUsername": "callumfraser",
+      "avatarUrl": "/images/speakers/callumfraser.svg"
+    },
+    {
+      "name": "Noor El-Sayed",
+      "email": "noorelsayed@example.com",
+      "jobTitle": "Architect",
+      "company": "Paddlecode",
+      "bio": "Noor draws boundaries that still make sense a year later.",
+      "githubUsername": "noorelsayed",
+      "avatarUrl": "/images/speakers/noorelsayed.svg"
+    },
+    {
+      "name": "Isla Moretti",
+      "email": "islamoretti@example.com",
+      "jobTitle": "Independent Consultant",
+      "company": "Stillwater IO",
+      "bio": "Isla helps teams leave an ORM when it stops helping.",
+      "githubUsername": "islamoretti",
+      "avatarUrl": "/images/speakers/islamoretti.svg"
+    },
+    {
+      "name": "Felix Navarro",
+      "email": "felixnavarro@example.com",
+      "jobTitle": "Developer Advocate",
+      "company": "Redgum Systems",
+      "bio": "Felix demos on a laptop that has survived three conferences.",
+      "githubUsername": "felixnavarro",
+      "avatarUrl": "/images/speakers/felixnavarro.svg"
+    },
+    {
+      "name": "Anika Deshpande",
+      "email": "anikadeshpande@example.com",
+      "jobTitle": "ML Engineer",
+      "company": "Queensbridge Labs",
+      "bio": "Anika writes the tests that keep model calls honest.",
+      "githubUsername": "anikadeshpande",
+      "avatarUrl": "/images/speakers/anikadeshpande.svg"
+    },
+    {
+      "name": "Jonah Okada",
+      "email": "jonahokada@example.com",
+      "jobTitle": "Backend Engineer",
+      "company": "Hoddle Works",
+      "bio": "Jonah treats configuration as code, including the typos.",
+      "githubUsername": "jonahokada",
+      "avatarUrl": "/images/speakers/jonahokada.svg"
+    },
+    {
+      "name": "Sable Nguyen",
+      "email": "sablenguyen@example.com",
+      "jobTitle": "Staff Engineer",
+      "company": "Flinders Loop",
+      "bio": "Sable chases tail latency and writes down what she finds.",
+      "githubUsername": "sablenguyen",
+      "avatarUrl": "/images/speakers/sablenguyen.svg"
+    },
+    {
+      "name": "Petra Holm",
+      "email": "petraholm@example.com",
+      "jobTitle": "Engineering Manager",
+      "company": "Yarraforge",
+      "bio": "Petra runs a platform team that ships on Thursdays.",
+      "githubUsername": "petraholm",
+      "avatarUrl": "/images/speakers/petraholm.svg"
+    },
+    {
+      "name": "Idris Bello",
+      "email": "idrisbello@example.com",
+      "jobTitle": "Security Engineer",
+      "company": "Lantern & Co",
+      "bio": "Idris reviews auth changes with a checklist and a pencil.",
+      "githubUsername": "idrisbello",
+      "avatarUrl": "/images/speakers/idrisbello.svg"
+    },
+    {
+      "name": "Camille Duval",
+      "email": "camilleduval@example.com",
+      "jobTitle": "Principal Developer",
+      "company": "Wharfline",
+      "bio": "Camille designs public APIs and then has to live with them.",
+      "githubUsername": "camilleduval",
+      "avatarUrl": "/images/speakers/camilleduval.svg"
+    },
+    {
+      "name": "Rafael Costa",
+      "email": "rafaelcosta@example.com",
+      "jobTitle": "SRE Manager",
+      "company": "Gumleaf Labs",
+      "bio": "Rafael wants fewer dashboards and clearer ones.",
+      "githubUsername": "rafaelcosta",
+      "avatarUrl": "/images/speakers/rafaelcosta.svg"
+    },
+    {
+      "name": "Hanae Mori",
+      "email": "hanaemori@example.com",
+      "jobTitle": "Software Engineer",
+      "company": "Tramway Systems",
+      "bio": "Hanae likes virtual threads and dislikes mystery thread pools.",
+      "githubUsername": "hanaemori",
+      "avatarUrl": "/images/speakers/hanaemori.svg"
+    },
+    {
+      "name": "Elliot Graves",
+      "email": "elliotgraves@example.com",
+      "jobTitle": "Build Engineer",
+      "company": "Southbank Grid",
+      "bio": "Elliot makes the build fail when a template is broken.",
+      "githubUsername": "elliotgraves",
+      "avatarUrl": "/images/speakers/elliotgraves.svg"
+    },
+    {
+      "name": "Zara Qureshi",
+      "email": "zaraqureshi@example.com",
+      "jobTitle": "Product Engineer",
+      "company": "Nightjar Analytics",
+      "bio": "Zara sits with support before she designs a feature.",
+      "githubUsername": "zaraqureshi",
+      "avatarUrl": "/images/speakers/zaraqureshi.svg"
+    },
+    {
+      "name": "Leon Vogt",
+      "email": "leonvogt@example.com",
+      "jobTitle": "Architect",
+      "company": "Saltpan Hosting",
+      "bio": "Leon draws one diagram and then deletes half of it.",
+      "githubUsername": "leonvogt",
+      "avatarUrl": "/images/speakers/leonvogt.svg"
+    },
+    {
+      "name": "Mira Ellison",
+      "email": "mirae@example.com",
+      "jobTitle": "Conference Director",
+      "company": "Yarra Dev Days",
+      "bio": "Mira runs the desk, the program, and the demo logins.",
+      "githubUsername": "mirae",
+      "avatarUrl": "/images/speakers/mirae.svg"
+    },
+    {
+      "name": "Bram Visser",
+      "email": "bramvisser@example.com",
+      "jobTitle": "Staff Engineer",
+      "company": "Paperbark Cloud",
+      "bio": "Bram has opinions about connection pools and will share them.",
+      "githubUsername": "bramvisser",
+      "avatarUrl": "/images/speakers/bramvisser.svg"
+    },
+    {
+      "name": "Asha Reddy",
+      "email": "ashareddy@example.com",
+      "jobTitle": "Developer Educator",
+      "company": "Merri Systems",
+      "bio": "Asha teaches Boot to people who just left a different stack.",
+      "githubUsername": "ashareddy",
+      "avatarUrl": "/images/speakers/ashareddy.svg"
+    },
+    {
+      "name": "Paloma Ruiz",
+      "email": "palomaruiz@example.com",
+      "jobTitle": "Backend Engineer",
+      "company": "Cobalt Tram",
+      "bio": "Paloma writes HTTP clients as interfaces and sleeps better.",
+      "githubUsername": "palomaruiz",
+      "avatarUrl": "/images/speakers/palomaruiz.svg"
+    },
+    {
+      "name": "Ned Kaur",
+      "email": "nedkaur@example.com",
+      "jobTitle": "Site Reliability Engineer",
+      "company": "Wattleforge",
+      "bio": "Ned pages himself less often than he used to.",
+      "githubUsername": "nedkaur",
+      "avatarUrl": "/images/speakers/nedkaur.svg"
+    }
+  ],
+  "talks": [
+    {
+      "speaker": "harperq",
+      "title": "Two Currents: a calm platform on Spring Boot 4",
+      "description": "Two Currents: a calm platform on Spring Boot 4 is a Yarra Dev Days session with Harper Quinn. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "KEYNOTE",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "coSpeakers": [
+        "mirae"
+      ],
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-17",
+        "starts": "09:30",
+        "ends": "10:30"
+      }
+    },
+    {
+      "speaker": "amirasolano",
+      "title": "The river doesn't hurry: traces you can actually read",
+      "description": "The river doesn't hurry: traces you can actually read is a Yarra Dev Days session with Amira Solano. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "KEYNOTE",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-18",
+        "starts": "16:30",
+        "ends": "17:30"
+      }
+    },
+    {
+      "speaker": "theomarch",
+      "title": "A full day with Spring Data JDBC",
+      "description": "A full day with Spring Data JDBC is a Yarra Dev Days session with Theo March. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "WORKSHOP",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-16",
+        "starts": "09:00",
+        "ends": "16:30"
+      }
+    },
+    {
+      "speaker": "niaokonkwo",
+      "title": "Nullness you can see: JSpecify in a real codebase",
+      "description": "Nullness you can see: JSpecify in a real codebase is a Yarra Dev Days session with Nia Okonkwo. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "WORKSHOP",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Lantern",
+        "day": "2027-11-16",
+        "starts": "09:00",
+        "ends": "16:30"
+      }
+    },
+    {
+      "speaker": "julesperrin",
+      "title": "Tool calls without the fog: a workshop on Spring AI",
+      "description": "Tool calls without the fog: a workshop on Spring AI is a Yarra Dev Days session with Jules Perrin. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "WORKSHOP",
+      "track": "AI",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Tramway",
+        "day": "2027-11-16",
+        "starts": "09:00",
+        "ends": "16:30"
+      }
+    },
+    {
+      "speaker": "harperq",
+      "title": "Flyway, and the migration you forgot to commit",
+      "description": "Flyway, and the migration you forgot to commit is a Yarra Dev Days session with Harper Quinn. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "TALK",
+      "track": "AI",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-17",
+        "starts": "08:45",
+        "ends": "09:30"
+      }
+    },
+    {
+      "speaker": "sorenblake",
+      "title": "Virtual threads, and the work you still have to split",
+      "description": "Virtual threads, and the work you still have to split is a Yarra Dev Days session with Soren Blake. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "TALK",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Lantern",
+        "day": "2027-11-17",
+        "starts": "08:45",
+        "ends": "09:30"
+      }
+    },
+    {
+      "speaker": "amirasolano",
+      "title": "HTTP interfaces instead of a hand-rolled client",
+      "description": "HTTP interfaces instead of a hand-rolled client is a Yarra Dev Days session with Amira Solano. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "TALK",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Tramway",
+        "day": "2027-11-17",
+        "starts": "08:45",
+        "ends": "09:30"
+      }
+    },
+    {
+      "speaker": "theomarch",
+      "title": "Retries that know a 404 will not heal",
+      "description": "Retries that know a 404 will not heal is a Yarra Dev Days session with Theo March. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "TALK",
+      "track": "AI",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-17",
+        "starts": "11:00",
+        "ends": "11:45"
+      }
+    },
+    {
+      "speaker": "niaokonkwo",
+      "title": "Why the connection waits until the first SQL",
+      "description": "Why the connection waits until the first SQL is a Yarra Dev Days session with Nia Okonkwo. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "LIGHTNING",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Lantern",
+        "day": "2027-11-17",
+        "starts": "11:00",
+        "ends": "11:45"
+      }
+    },
+    {
+      "speaker": "julesperrin",
+      "title": "Version 1 still has one speaker",
+      "description": "Version 1 still has one speaker is a Yarra Dev Days session with Jules Perrin. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "TALK",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Tramway",
+        "day": "2027-11-17",
+        "starts": "11:00",
+        "ends": "11:45"
+      }
+    },
+    {
+      "speaker": "keikowatanabe",
+      "title": "Co-speakers, and the mobile app that cannot change",
+      "description": "Co-speakers, and the mobile app that cannot change is a Yarra Dev Days session with Keiko Watanabe. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "TALK",
+      "track": "AI",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "coSpeakers": [
+        "rowanhale"
+      ],
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-17",
+        "starts": "12:00",
+        "ends": "12:45"
+      }
+    },
+    {
+      "speaker": "leilafarouk",
+      "title": "Problem details your frontend can render",
+      "description": "Problem details your frontend can render is a Yarra Dev Days session with Leila Farouk. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "TALK",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Lantern",
+        "day": "2027-11-17",
+        "starts": "12:00",
+        "ends": "12:45"
+      }
+    },
+    {
+      "speaker": "owenbriggs",
+      "title": "A login page that is actually yours",
+      "description": "A login page that is actually yours is a Yarra Dev Days session with Owen Briggs. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "TALK",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Tramway",
+        "day": "2027-11-17",
+        "starts": "12:00",
+        "ends": "12:45"
+      }
+    },
+    {
+      "speaker": "chiarabenedetti",
+      "title": "Role hierarchy without a second if statement",
+      "description": "Role hierarchy without a second if statement is a Yarra Dev Days session with Chiara Benedetti. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "TALK",
+      "track": "AI",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-17",
+        "starts": "13:45",
+        "ends": "14:30"
+      }
+    },
+    {
+      "speaker": "malikadewale",
+      "title": "Seed data that refuses a null in a primitive",
+      "description": "Seed data that refuses a null in a primitive is a Yarra Dev Days session with Malik Adewale. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "TALK",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Lantern",
+        "day": "2027-11-17",
+        "starts": "13:45",
+        "ends": "14:30"
+      }
+    },
+    {
+      "speaker": "ingridsolberg",
+      "title": "Templates that fail the build, not the first click",
+      "description": "Templates that fail the build, not the first click is a Yarra Dev Days session with Ingrid Solberg. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "TALK",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Tramway",
+        "day": "2027-11-17",
+        "starts": "13:45",
+        "ends": "14:30"
+      }
+    },
+    {
+      "speaker": "hugocastell",
+      "title": "Grafana when you only wanted a log line",
+      "description": "Grafana when you only wanted a log line is a Yarra Dev Days session with Hugo Castell. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "TALK",
+      "track": "AI",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-17",
+        "starts": "14:45",
+        "ends": "15:30"
+      }
+    },
+    {
+      "speaker": "meilinzhou",
+      "title": "The dialect bean AOT asked for",
+      "description": "The dialect bean AOT asked for is a Yarra Dev Days session with Mei-Lin Zhou. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "LIGHTNING",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Lantern",
+        "day": "2027-11-17",
+        "starts": "14:45",
+        "ends": "15:30"
+      }
+    },
+    {
+      "speaker": "callumfraser",
+      "title": "Configuration that fails at startup, on purpose",
+      "description": "Configuration that fails at startup, on purpose is a Yarra Dev Days session with Callum Fraser. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "TALK",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Tramway",
+        "day": "2027-11-17",
+        "starts": "14:45",
+        "ends": "15:30"
+      }
+    },
+    {
+      "speaker": "noorelsayed",
+      "title": "Ten calls at once, and not eleven",
+      "description": "Ten calls at once, and not eleven is a Yarra Dev Days session with Noor El-Sayed. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "TALK",
+      "track": "AI",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-17",
+        "starts": "16:15",
+        "ends": "17:00"
+      }
+    },
+    {
+      "speaker": "islamoretti",
+      "title": "What a 503 looks like in Tempo",
+      "description": "What a 503 looks like in Tempo is a Yarra Dev Days session with Isla Moretti. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "TALK",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Lantern",
+        "day": "2027-11-17",
+        "starts": "16:15",
+        "ends": "17:00"
+      }
+    },
+    {
+      "speaker": "felixnavarro",
+      "title": "Records as the whole domain",
+      "description": "Records as the whole domain is a Yarra Dev Days session with Felix Navarro. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "TALK",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Tramway",
+        "day": "2027-11-17",
+        "starts": "16:15",
+        "ends": "17:00"
+      }
+    },
+    {
+      "speaker": "anikadeshpande",
+      "title": "The clock that pretends it is October",
+      "description": "The clock that pretends it is October is a Yarra Dev Days session with Anika Deshpande. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "TALK",
+      "track": "AI",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-17",
+        "starts": "17:15",
+        "ends": "18:00"
+      }
+    },
+    {
+      "speaker": "jonahokada",
+      "title": "Accept, reject, and the talk that already decided",
+      "description": "Accept, reject, and the talk that already decided is a Yarra Dev Days session with Jonah Okada. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "TALK",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Lantern",
+        "day": "2027-11-17",
+        "starts": "17:15",
+        "ends": "18:00"
+      }
+    },
+    {
+      "speaker": "sablenguyen",
+      "title": "Descriptions that are longer than a toast",
+      "description": "Descriptions that are longer than a toast is a Yarra Dev Days session with Sable Nguyen. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "TALK",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Tramway",
+        "day": "2027-11-17",
+        "starts": "17:15",
+        "ends": "18:00"
+      }
+    },
+    {
+      "speaker": "petraholm",
+      "title": "Rooms, seats, and a property that must be positive",
+      "description": "Rooms, seats, and a property that must be positive is a Yarra Dev Days session with Petra Holm. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "TALK",
+      "track": "AI",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-18",
+        "starts": "08:30",
+        "ends": "09:15"
+      }
+    },
+    {
+      "speaker": "idrisbello",
+      "title": "Docker Compose that does not stop the other app",
+      "description": "Docker Compose that does not stop the other app is a Yarra Dev Days session with Idris Bello. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "LIGHTNING",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Lantern",
+        "day": "2027-11-18",
+        "starts": "08:30",
+        "ends": "09:15"
+      }
+    },
+    {
+      "speaker": "camilleduval",
+      "title": "Postgres 18 and the directory that moved",
+      "description": "Postgres 18 and the directory that moved is a Yarra Dev Days session with Camille Duval. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "TALK",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Tramway",
+        "day": "2027-11-18",
+        "starts": "08:30",
+        "ends": "09:15"
+      }
+    },
+    {
+      "speaker": "rafaelcosta",
+      "title": "Testcontainers, and the test that brings its own database",
+      "description": "Testcontainers, and the test that brings its own database is a Yarra Dev Days session with Rafael Costa. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "TALK",
+      "track": "AI",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-18",
+        "starts": "09:30",
+        "ends": "10:15"
+      }
+    },
+    {
+      "speaker": "hanaemori",
+      "title": "MockMvcTester, AssertJ, and a header",
+      "description": "MockMvcTester, AssertJ, and a header is a Yarra Dev Days session with Hanae Mori. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "TALK",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Lantern",
+        "day": "2027-11-18",
+        "starts": "09:30",
+        "ends": "10:15"
+      }
+    },
+    {
+      "speaker": "elliotgraves",
+      "title": "RestTestClient without dragging in WebFlux",
+      "description": "RestTestClient without dragging in WebFlux is a Yarra Dev Days session with Elliot Graves. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "TALK",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Tramway",
+        "day": "2027-11-18",
+        "starts": "09:30",
+        "ends": "10:15"
+      }
+    },
+    {
+      "speaker": "zaraqureshi",
+      "title": "The Sunset header, recomputed for Melbourne",
+      "description": "The Sunset header, recomputed for Melbourne is a Yarra Dev Days session with Zara Qureshi. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "TALK",
+      "track": "AI",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-18",
+        "starts": "10:45",
+        "ends": "11:30"
+      }
+    },
+    {
+      "speaker": "leonvogt",
+      "title": "Sampling every trace, just for the demo",
+      "description": "Sampling every trace, just for the demo is a Yarra Dev Days session with Leon Vogt. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "TALK",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Lantern",
+        "day": "2027-11-18",
+        "starts": "10:45",
+        "ends": "11:30"
+      }
+    },
+    {
+      "speaker": "mirae",
+      "title": "Security spans, and why we turned them off",
+      "description": "Security spans, and why we turned them off is a Yarra Dev Days session with Mira Ellison. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "TALK",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Tramway",
+        "day": "2027-11-18",
+        "starts": "10:45",
+        "ends": "11:30"
+      }
+    },
+    {
+      "speaker": "bramvisser",
+      "title": "A fake GitHub that fails on purpose",
+      "description": "A fake GitHub that fails on purpose is a Yarra Dev Days session with Bram Visser. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "TALK",
+      "track": "AI",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-18",
+        "starts": "11:45",
+        "ends": "12:30"
+      }
+    },
+    {
+      "speaker": "ashareddy",
+      "title": "One button, then the other",
+      "description": "One button, then the other is a Yarra Dev Days session with Asha Reddy. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "LIGHTNING",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Lantern",
+        "day": "2027-11-18",
+        "starts": "11:45",
+        "ends": "12:30"
+      }
+    },
+    {
+      "speaker": "palomaruiz",
+      "title": "Carrier threads and the illusion of infinite scale",
+      "description": "Carrier threads and the illusion of infinite scale is a Yarra Dev Days session with Paloma Ruiz. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "TALK",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Tramway",
+        "day": "2027-11-18",
+        "starts": "11:45",
+        "ends": "12:30"
+      }
+    },
+    {
+      "speaker": "nedkaur",
+      "title": "Jackson 3, and the mapper you cannot mutate",
+      "description": "Jackson 3, and the mapper you cannot mutate is a Yarra Dev Days session with Ned Kaur. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "TALK",
+      "track": "AI",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-18",
+        "starts": "13:15",
+        "ends": "14:00"
+      }
+    },
+    {
+      "speaker": "harperq",
+      "title": "ISO-8601 without registering a module",
+      "description": "ISO-8601 without registering a module is a Yarra Dev Days session with Harper Quinn. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "TALK",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Lantern",
+        "day": "2027-11-18",
+        "starts": "13:15",
+        "ends": "14:00"
+      }
+    },
+    {
+      "speaker": "sorenblake",
+      "title": "Package by feature, not by layer",
+      "description": "Package by feature, not by layer is a Yarra Dev Days session with Soren Blake. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "TALK",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Tramway",
+        "day": "2027-11-18",
+        "starts": "13:15",
+        "ends": "14:00"
+      }
+    },
+    {
+      "speaker": "amirasolano",
+      "title": "Starters you add when the module needs them",
+      "description": "Starters you add when the module needs them is a Yarra Dev Days session with Amira Solano. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "TALK",
+      "track": "AI",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-18",
+        "starts": "14:15",
+        "ends": "15:00"
+      }
+    },
+    {
+      "speaker": "theomarch",
+      "title": "The twelve configurations Boot 4 left behind",
+      "description": "The twelve configurations Boot 4 left behind is a Yarra Dev Days session with Theo March. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "TALK",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Lantern",
+        "day": "2027-11-18",
+        "starts": "14:15",
+        "ends": "15:00"
+      }
+    },
+    {
+      "speaker": "niaokonkwo",
+      "title": "Ask the Desk, and the question it will not answer",
+      "description": "Ask the Desk, and the question it will not answer is a Yarra Dev Days session with Nia Okonkwo. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "TALK",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Tramway",
+        "day": "2027-11-18",
+        "starts": "14:15",
+        "ends": "15:00"
+      }
+    },
+    {
+      "speaker": "julesperrin",
+      "title": "Five questions an hour is a feature",
+      "description": "Five questions an hour is a feature is a Yarra Dev Days session with Jules Perrin. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "TALK",
+      "track": "AI",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-18",
+        "starts": "15:15",
+        "ends": "16:00"
+      }
+    },
+    {
+      "speaker": "keikowatanabe",
+      "title": "A quota that survives a new cookie, almost",
+      "description": "A quota that survives a new cookie, almost is a Yarra Dev Days session with Keiko Watanabe. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "LIGHTNING",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Lantern",
+        "day": "2027-11-18",
+        "starts": "15:15",
+        "ends": "16:00"
+      }
+    },
+    {
+      "speaker": "rowanhale",
+      "title": "CSRF on a public chat box",
+      "description": "CSRF on a public chat box is a Yarra Dev Days session with Rowan Hale. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "TALK",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Tramway",
+        "day": "2027-11-18",
+        "starts": "15:15",
+        "ends": "16:00"
+      }
+    },
+    {
+      "speaker": "leilafarouk",
+      "title": "The organizer who is also a speaker",
+      "description": "The organizer who is also a speaker is a Yarra Dev Days session with Leila Farouk. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "TALK",
+      "track": "AI",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Wharf Hall",
+        "day": "2027-11-18",
+        "starts": "16:05",
+        "ends": "16:15"
+      }
+    },
+    {
+      "speaker": "owenbriggs",
+      "title": "Workshops with thirty chairs and a long lunch",
+      "description": "Workshops with thirty chairs and a long lunch is a Yarra Dev Days session with Owen Briggs. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "TALK",
+      "track": "SPRING",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Lantern",
+        "day": "2027-11-18",
+        "starts": "16:05",
+        "ends": "16:15"
+      }
+    },
+    {
+      "speaker": "chiarabenedetti",
+      "title": "Lightning talks with no Q&A and no apology",
+      "description": "Lightning talks with no Q&A and no apology is a Yarra Dev Days session with Chiara Benedetti. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "TALK",
+      "track": "JAVA",
+      "status": "ACCEPTED",
+      "submittedAt": "2026-09-12T09:30",
+      "session": {
+        "room": "Tramway",
+        "day": "2027-11-18",
+        "starts": "16:05",
+        "ends": "16:15"
+      }
+    },
+    {
+      "speaker": "malikadewale",
+      "title": "A keynote with two names",
+      "description": "A keynote with two names is a Yarra Dev Days session with Malik Adewale. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "TALK",
+      "track": "AI",
+      "status": "SUBMITTED",
+      "submittedAt": "2026-09-12T09:30"
+    },
+    {
+      "speaker": "ingridsolberg",
+      "title": "Melbourne time, including the offset you forget",
+      "description": "Melbourne time, including the offset you forget is a Yarra Dev Days session with Ingrid Solberg. The spring hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "INTERMEDIATE",
+      "format": "TALK",
+      "track": "SPRING",
+      "status": "SUBMITTED",
+      "submittedAt": "2026-09-12T09:30"
+    },
+    {
+      "speaker": "hugocastell",
+      "title": "Flinders Wharf Hall is not a real building",
+      "description": "Flinders Wharf Hall is not a real building is a Yarra Dev Days session with Hugo Castell. The java hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "ADVANCED",
+      "format": "TALK",
+      "track": "JAVA",
+      "status": "SUBMITTED",
+      "submittedAt": "2026-09-12T09:30"
+    },
+    {
+      "speaker": "meilinzhou",
+      "title": "Sponsors who will not take your meeting",
+      "description": "Sponsors who will not take your meeting is a Yarra Dev Days session with Mei-Lin Zhou. The ai hour stays concrete: a design that shipped, the failure that showed up a week later, and the small change that made the next incident shorter. Bring a laptop if you like, but the point is the decision, not the slide count. You should leave Flinders Wharf Hall with one thing you can try on Monday without a rewrite.",
+      "level": "BEGINNER",
+      "format": "TALK",
+      "track": "AI",
+      "status": "REJECTED",
+      "submittedAt": "2026-09-12T09:30"
+    }
+  ],
+  "breaks": [
+    {
+      "label": "Morning tea",
+      "day": "2027-11-17",
+      "starts": "10:30",
+      "ends": "11:00"
+    },
+    {
+      "label": "Lunch on the terrace",
+      "day": "2027-11-17",
+      "starts": "12:45",
+      "ends": "13:45"
+    },
+    {
+      "label": "Afternoon tea",
+      "day": "2027-11-17",
+      "starts": "15:30",
+      "ends": "16:15"
+    },
+    {
+      "label": "Doors open",
+      "day": "2027-11-18",
+      "starts": "08:00",
+      "ends": "08:30"
+    },
+    {
+      "label": "Morning tea",
+      "day": "2027-11-18",
+      "starts": "10:15",
+      "ends": "10:45"
+    },
+    {
+      "label": "Lunch on the terrace",
+      "day": "2027-11-18",
+      "starts": "12:30",
+      "ends": "13:15"
+    },
+    {
+      "label": "Afternoon tea",
+      "day": "2027-11-18",
+      "starts": "16:15",
+      "ends": "16:30"
+    }
+  ]
+}

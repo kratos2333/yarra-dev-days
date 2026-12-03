@@ -1,0 +1,75 @@
+server:
+  port: 0
+
+spring:
+  mvc:
+    apiversion:
+      default: 1
+  docker:
+    compose:
+      enabled: false
+  http:
+    serviceclient:
+      github:
+        base-url: http://localhost:${server.port:8090}/fake-github
+        default-header:
+          X-GitHub-Api-Version: 2022-11-28
+        read-timeout: 5s
+  ai:
+    openai:
+      api-key: sk-test-not-real
+      chat:
+        model: gpt-6-luna
+        reasoning-effort: none
+    model:
+      embedding: none
+      image: none
+      audio:
+        speech: none
+        transcription: none
+      moderation: none
+  datasource:
+    driver-class-name: org.postgresql.Driver
+
+management:
+  tracing:
+    sampling:
+      probability: 1.0
+    export:
+      enabled: false
+  otlp:
+    metrics:
+      export:
+        enabled: false
+  logging:
+    export:
+      otlp:
+        enabled: false
+  observations:
+    enable:
+      spring.security: false
+
+gg:
+  jte:
+    development-mode: false
+    use-precompiled-templates: true
+    trim-control-structures: true
+
+yarradev:
+  today: 2026-10-01
+  cfp:
+    max-submissions-per-speaker: 3
+    closing-soon-days: 7
+  rooms:
+    - name: Wharf Hall
+      seats: 1200
+    - name: Lantern
+      seats: 400
+    - name: Tramway
+      seats: 250
+  ask:
+    per-visitor-per-hour: 5
+    per-day: 50
+  fake-github:
+    latency: 0ms
+    fail-every: 0
