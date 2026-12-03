@@ -2,6 +2,13 @@ spring:
   docker:
     compose:
       enabled: false
+  http:
+    serviceclient:
+      github:
+        base-url: http://localhost:${server.port:8090}/fake-github
+        default-header:
+          X-GitHub-Api-Version: 2022-11-28
+        read-timeout: 5s
 management:
   tracing:
     export:

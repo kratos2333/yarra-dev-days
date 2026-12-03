@@ -1,5 +1,7 @@
+@import dev.yarradevdays.github.SyncResult
 @import dev.yarradevdays.organizer.OrganizerDashboard
 @param OrganizerDashboard dashboard
+@param SyncResult sync = null
 @param String decided = ""
 @template.layout.page(title = "Organizer", active = "organizer", content = @`
 <main class="wrap">
@@ -34,6 +36,18 @@
                 </form>
             </article>
         @endfor
+    @endif
+    <h2>Refresh speaker profiles</h2>
+    <p>The fake GitHub answers slowly and fails every 5th call. One-at-a-time waits on each profile. Virtual threads run up to 10 at once.</p>
+    <div class="actions">
+        <form method="post" action="/organizer/github/refresh">
+            @template.tags.csrf()
+            <input type="hidden" name="mode" value="ONE_AT_A_TIME">
+            <button class="btn btn-quiet" type="submit">One at a time</button>
+        </form>
+    </div>
+    @if(sync != null)
+        <p class="alert">${sync.mode().label()}: ${sync.speakers()} speakers, ${sync.updated()} updated, ${sync.retried()} retried, ${sync.failed()} failed, peak ${sync.peak()}, ${sync.tookLabel()}.</p>
     @endif
 </main>
 `)

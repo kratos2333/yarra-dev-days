@@ -9,6 +9,8 @@ import dev.yarradevdays.YarraProperties;
 import dev.yarradevdays.conference.CfpBadge;
 import dev.yarradevdays.conference.Conference;
 import dev.yarradevdays.conference.Conferences;
+import dev.yarradevdays.github.GitHubSync;
+import dev.yarradevdays.github.SyncResult;
 import dev.yarradevdays.speaker.SpeakerRepository;
 import dev.yarradevdays.submission.Status;
 import dev.yarradevdays.submission.Submission;
@@ -20,6 +22,7 @@ import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.server.ResponseStatusException;
 import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
@@ -38,13 +41,16 @@ class OrganizerController {
 
 	private final Clock clock;
 
+	private final GitHubSync gitHubSync;
+
 	OrganizerController(Conferences conferences, SubmissionRepository submissions, SpeakerRepository speakers,
-			YarraProperties properties, Clock clock) {
+			YarraProperties properties, Clock clock, GitHubSync gitHubSync) {
 		this.conferences = conferences;
 		this.submissions = submissions;
 		this.speakers = speakers;
 		this.properties = properties;
 		this.clock = clock;
+		this.gitHubSync = gitHubSync;
 	}
 
 	@GetMapping("/organizer")
@@ -74,6 +80,12 @@ class OrganizerController {
 	@PostMapping("/organizer/submissions/{id}/reject")
 	String reject(@PathVariable Long id, RedirectAttributes redirect) {
 		return decide(id, Status.REJECTED, "Rejected", redirect);
+	}
+
+	@PostMapping("/organizer/github/refresh")
+	String refreshFromGitHub(@RequestParam SyncResult.Mode mode, RedirectAttributes redirect) {
+		redirect.addFlashAttribute("sync", gitHubSync.refresh(mode));
+		return "redirect:/organizer";
 	}
 
 	private String decide(Long id, Status decision, String verb, RedirectAttributes redirect) {
