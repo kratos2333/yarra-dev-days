@@ -176,4 +176,30 @@
 			</plugin>
 		</plugins>
 	</build>
+	<profiles>
+		<profile>
+			<id>generate-sql-seed</id>
+			<build>
+				<plugins>
+					<plugin>
+						<groupId>org.codehaus.mojo</groupId>
+						<artifactId>exec-maven-plugin</artifactId>
+						<version>3.6.3</version>
+						<executions>
+							<execution>
+								<id>generate-sql-seed</id>
+								<phase>test-compile</phase>
+								<goals><goal>java</goal></goals>
+								<configuration>
+									<mainClass>dev.yarradevdays.seed.SqlSeedGenerator</mainClass>
+									<classpathScope>test</classpathScope>
+									<arguments><argument>${project.basedir}</argument></arguments>
+								</configuration>
+							</execution>
+						</executions>
+					</plugin>
+				</plugins>
+			</build>
+		</profile>
+	</profiles>
 </project>

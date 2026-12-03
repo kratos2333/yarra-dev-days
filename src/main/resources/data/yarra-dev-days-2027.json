@@ -336,6 +336,9 @@
       "track": "SPRING",
       "status": "ACCEPTED",
       "submittedAt": "2026-09-12T09:30",
+      "coSpeakers": [
+        "mirae"
+      ],
       "session": {
         "room": "Wharf Hall",
         "day": "2027-11-17",
@@ -512,6 +515,9 @@
       "track": "AI",
       "status": "ACCEPTED",
       "submittedAt": "2026-09-12T09:30",
+      "coSpeakers": [
+        "rowanhale"
+      ],
       "session": {
         "room": "Wharf Hall",
         "day": "2027-11-17",

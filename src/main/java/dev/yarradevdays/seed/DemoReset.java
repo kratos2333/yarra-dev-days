@@ -30,7 +30,7 @@ class DemoReset {
 	@Transactional
 	public void reset() throws Exception {
 		jdbc.sql("""
-				truncate table session, schedule_break, submission, speaker, conference
+				truncate table co_speaker, session, schedule_break, submission, speaker, conference
 				restart identity cascade
 				""").update();
 		loader.load();

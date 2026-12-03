@@ -10,6 +10,8 @@ import java.util.Map;
 
 import dev.yarradevdays.conference.Conference;
 import dev.yarradevdays.conference.ConferenceRepository;
+import dev.yarradevdays.schedule.CoSpeaker;
+import dev.yarradevdays.schedule.CoSpeakerRepository;
 import dev.yarradevdays.schedule.ScheduleBreak;
 import dev.yarradevdays.schedule.ScheduleBreakRepository;
 import dev.yarradevdays.schedule.Session;
@@ -55,10 +57,12 @@ class SampleDataLoader implements CommandLineRunner {
 
 	private final ScheduleBreakRepository breaks;
 
+	private final CoSpeakerRepository coSpeakers;
+
 	SampleDataLoader(JsonMapper jsonMapper, Validator validator,
 			@Value("classpath:data/yarra-dev-days-2027.json") Resource file, ConferenceRepository conferences,
 			SpeakerRepository speakers, SubmissionRepository submissions, SessionRepository sessions,
-			ScheduleBreakRepository breaks) {
+			ScheduleBreakRepository breaks, CoSpeakerRepository coSpeakers) {
 		this.jsonMapper = jsonMapper;
 		this.validator = validator;
 		this.file = file;
@@ -67,6 +71,7 @@ class SampleDataLoader implements CommandLineRunner {
 		this.submissions = submissions;
 		this.sessions = sessions;
 		this.breaks = breaks;
+		this.coSpeakers = coSpeakers;
 	}
 
 	@Override
@@ -109,6 +114,18 @@ class SampleDataLoader implements CommandLineRunner {
 			Submission submission = submissions.save(new Submission(null, conference.requireId(), speaker.requireId(),
 					talk.title(), talk.description(), talk.level(), talk.format(), talk.track(), talk.status(),
 					instant(talk.submittedAt(), zone)));
+			var additional = talk.coSpeakers();
+			if (additional != null) {
+				for (String username : additional.stream().distinct().toList()) {
+					Speaker coSpeaker = byUsername.get(username);
+					if (coSpeaker == null) {
+						throw new IllegalStateException("Unknown co-speaker \"" + username + "\" on \"" + talk.title() + "\"");
+					}
+					if (!coSpeaker.requireId().equals(speaker.requireId())) {
+						coSpeakers.save(new CoSpeaker(null, submission.requireId(), coSpeaker.requireId()));
+					}
+				}
+			}
 			var slot = talk.session();
 			if (slot != null) {
 				sessions.save(new Session(null, conference.requireId(), submission.requireId(), slot.room(),

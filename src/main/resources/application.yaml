@@ -6,6 +6,9 @@ spring:
   threads:
     virtual:
       enabled: true
+  mvc:
+    apiversion:
+      default: 1
   docker:
     compose:
       lifecycle-management: start-only
