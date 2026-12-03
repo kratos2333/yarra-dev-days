@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 
+import dev.yarradevdays.YarraProperties;
 import dev.yarradevdays.conference.Cfp;
 import dev.yarradevdays.conference.CfpBadge;
 import dev.yarradevdays.conference.Conference;
@@ -42,15 +43,18 @@ class CfpController {
 
 	private final SubmissionRepository submissions;
 
+	private final YarraProperties properties;
+
 	private final Clock clock;
 
 	private final SubmissionMetrics metrics;
 
 	CfpController(Conferences conferences, SignedInSpeaker signedIn, SubmissionRepository submissions,
-			Clock clock, SubmissionMetrics metrics) {
+			YarraProperties properties, Clock clock, SubmissionMetrics metrics) {
 		this.conferences = conferences;
 		this.signedIn = signedIn;
 		this.submissions = submissions;
+		this.properties = properties;
 		this.clock = clock;
 		this.metrics = metrics;
 	}
@@ -73,7 +77,7 @@ class CfpController {
 		List<Problem> problems = problems(result, form);
 		long mine = submissions.countByConferenceIdAndSpeakerIdAndStatusNot(conference.requireId(), me.requireId(),
 				Status.WITHDRAWN);
-		int max = 3;
+		int max = properties.cfp().maxSubmissionsPerSpeaker();
 		if (problems.isEmpty() && mine >= max) {
 			problems.add(new Problem(null, "LIMIT_REACHED",
 					"You already have " + mine + " submissions for " + conference.name(),
@@ -97,11 +101,11 @@ class CfpController {
 			.map(f -> new CfpPage.FormatOption(f, f == Format.WORKSHOP
 					? "Full day on " + WORKSHOP_DAY.format(conference.startsOn()) + ", 30 seats" : f.blurb()))
 			.toList();
-		var page = new CfpPage(conference, CfpBadge.withTime(conference, now, 7), me, form,
+		var page = new CfpPage(conference, CfpBadge.withTime(conference, now, properties.cfp().closingSoonDays()), me, form,
 				problems, formats,
 				submissions.countByConferenceIdAndSpeakerIdAndStatusNot(conference.requireId(), me.requireId(),
 						Status.WITHDRAWN),
-				3,
+				properties.cfp().maxSubmissionsPerSpeaker(),
 				CLOSED_AT.format(conference.cfpClosesAt().atZone(conference.zone())),
 				DAY.format(conference.cfpClosesAt().atZone(conference.zone()).toLocalDate().plusWeeks(4)));
 		return new ModelAndView("pages/cfp", Map.of("page", page), status);

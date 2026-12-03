@@ -14,3 +14,23 @@ gg:
   jte:
     development-mode: true
     trim-control-structures: true
+yarradev:
+  # Demo "today", so the call for papers stays open after the real close date.
+  # The time of day stays real. Remove this line to use the real date.
+  today: 2026-10-01
+  cfp:
+    max-submissions-per-speaker: 3
+    closing-soon-days: 7
+  rooms:
+    - name: Wharf Hall
+      seats: 1200
+    - name: Lantern
+      seats: 400
+    - name: Tramway
+      seats: 250
+  ask:
+    per-visitor-per-hour: 5
+    per-day: 50
+  fake-github:
+    latency: 500ms
+    fail-every: 5

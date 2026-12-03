@@ -9,6 +9,8 @@ import java.util.List;
 import java.util.Map;
 import java.util.TreeMap;
 
+import dev.yarradevdays.YarraProperties;
+import dev.yarradevdays.YarraProperties.Room;
 import dev.yarradevdays.conference.Conference;
 import dev.yarradevdays.schedule.ScheduleView.Card;
 import dev.yarradevdays.schedule.ScheduleView.Day;
@@ -33,9 +35,12 @@ class Schedule {
 
 	private final ScheduleBreakRepository breaks;
 
-	Schedule(Program program, ScheduleBreakRepository breaks) {
+	private final YarraProperties properties;
+
+	Schedule(Program program, ScheduleBreakRepository breaks, YarraProperties properties) {
 		this.program = program;
 		this.breaks = breaks;
+		this.properties = properties;
 	}
 
 	ScheduleView day(Conference conference, @Nullable LocalDate requested, @Nullable Track track,
@@ -111,8 +116,7 @@ class Schedule {
 
 	private List<Room> rooms(List<ScheduledTalk> today) {
 		Map<String, Room> rooms = new LinkedHashMap<>();
-		List.of(new Room("Wharf Hall", 1200), new Room("Lantern", 400), new Room("Tramway", 250))
-			.forEach(room -> rooms.put(room.name(), room));
+		properties.rooms().forEach(room -> rooms.put(room.name(), room));
 		today.forEach(talk -> rooms.putIfAbsent(talk.session().room(), new Room(talk.session().room(), 0)));
 		return List.copyOf(rooms.values());
 	}

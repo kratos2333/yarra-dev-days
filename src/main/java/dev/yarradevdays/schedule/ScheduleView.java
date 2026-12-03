@@ -3,6 +3,7 @@ package dev.yarradevdays.schedule;
 import java.time.LocalDate;
 import java.util.List;
 
+import dev.yarradevdays.YarraProperties.Room;
 import dev.yarradevdays.submission.Format;
 import dev.yarradevdays.submission.Level;
 import dev.yarradevdays.submission.Track;

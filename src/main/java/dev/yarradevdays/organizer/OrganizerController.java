@@ -5,6 +5,7 @@ import java.time.format.DateTimeFormatter;
 import java.util.List;
 import java.util.Locale;
 
+import dev.yarradevdays.YarraProperties;
 import dev.yarradevdays.conference.CfpBadge;
 import dev.yarradevdays.conference.Conference;
 import dev.yarradevdays.conference.Conferences;
@@ -33,13 +34,16 @@ class OrganizerController {
 
 	private final SpeakerRepository speakers;
 
+	private final YarraProperties properties;
+
 	private final Clock clock;
 
 	OrganizerController(Conferences conferences, SubmissionRepository submissions, SpeakerRepository speakers,
-			Clock clock) {
+			YarraProperties properties, Clock clock) {
 		this.conferences = conferences;
 		this.submissions = submissions;
 		this.speakers = speakers;
+		this.properties = properties;
 		this.clock = clock;
 	}
 
@@ -58,7 +62,7 @@ class OrganizerController {
 					SUBMITTED_ON.format(submission.submittedAt().atZone(conference.zone()))))
 			.toList();
 		model.addAttribute("dashboard", new OrganizerDashboard(conference,
-				CfpBadge.withTime(conference, clock.instant(), 7), counts, toDecide));
+				CfpBadge.withTime(conference, clock.instant(), properties.cfp().closingSoonDays()), counts, toDecide));
 		return "pages/organizer";
 	}
 

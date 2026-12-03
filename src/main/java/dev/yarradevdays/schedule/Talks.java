@@ -5,8 +5,7 @@ import java.time.format.DateTimeFormatter;
 import java.util.List;
 import java.util.Optional;
 
-import java.util.Locale;
-import java.util.Map;
+import dev.yarradevdays.YarraProperties;
 import dev.yarradevdays.conference.Conference;
 import dev.yarradevdays.speaker.Speaker;
 import dev.yarradevdays.submission.Submission;
@@ -23,8 +22,11 @@ public class Talks {
 
 	private final Program program;
 
-	Talks(Program program) {
+	private final YarraProperties properties;
+
+	Talks(Program program, YarraProperties properties) {
 		this.program = program;
+		this.properties = properties;
 	}
 
 	Optional<TalkDetail> talk(Conference conference, Long id) {
@@ -44,11 +46,12 @@ public class Talks {
 		});
 	}
 
-	private static final Map<String, Integer> SEATS = Map.of("Wharf Hall", 1200, "Lantern", 400, "Tramway", 250);
-
 	private @Nullable String seats(String room) {
-		Integer seats = SEATS.get(room);
-		return seats == null ? null : String.format(Locale.US, "%,d seats", seats);
+		return properties.rooms().stream()
+			.filter(candidate -> candidate.name().equals(room))
+			.findFirst()
+			.map(YarraProperties.Room::seatsLabel)
+			.orElse(null);
 	}
 
 	public record TalkDetail(Long conferenceId, Submission submission, List<Speaker> speakers, String day, String time,

@@ -5,6 +5,7 @@ import java.util.Arrays;
 import java.util.Comparator;
 import java.util.List;
 
+import dev.yarradevdays.YarraProperties;
 import dev.yarradevdays.conference.CfpBadge;
 import dev.yarradevdays.conference.Conference;
 import dev.yarradevdays.conference.Conferences;
@@ -32,12 +33,15 @@ class LandingController {
 
 	private final Lineup lineup;
 
+	private final YarraProperties properties;
+
 	private final Clock clock;
 
-	LandingController(Conferences conferences, Program program, Lineup lineup, Clock clock) {
+	LandingController(Conferences conferences, Program program, Lineup lineup, YarraProperties properties, Clock clock) {
 		this.conferences = conferences;
 		this.program = program;
 		this.lineup = lineup;
+		this.properties = properties;
 		this.clock = clock;
 	}
 
@@ -56,7 +60,7 @@ class LandingController {
 					talks.stream().filter(talk -> talk.submission().track() == track).count()))
 			.toList();
 		model.addAttribute("page", new LandingPage(conference,
-				CfpBadge.of(conference, clock.instant(), 7), featured, speakers.size(),
+				CfpBadge.of(conference, clock.instant(), properties.cfp().closingSoonDays()), featured, speakers.size(),
 				tracks));
 		return "pages/landing";
 	}
