@@ -32,4 +32,12 @@ class GitHubSyncTests {
 		assertThat(result.retried()).isZero();
 	}
 
+	@Test
+	void virtualThreadsStayInsideTheConcurrencyLimit() {
+		fakeGitHub.tune(Duration.ofMillis(20), 0);
+		SyncResult result = sync.refresh(SyncResult.Mode.VIRTUAL_THREADS);
+		assertThat(result.failed()).isZero();
+		assertThat(result.peak()).isBetween(1, 10);
+	}
+
 }

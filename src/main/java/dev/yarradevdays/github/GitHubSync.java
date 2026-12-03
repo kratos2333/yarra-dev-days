@@ -3,6 +3,9 @@ package dev.yarradevdays.github;
 import java.time.Duration;
 import java.util.List;
 import java.util.Objects;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.Future;
 
 
 import org.jspecify.annotations.Nullable;
@@ -38,7 +41,16 @@ public class GitHubSync {
 		List<Speaker> onGitHub = speakers.findAll().stream().filter(speaker -> speaker.githubUsername() != null).toList();
 		SyncStats stats = new SyncStats();
 		long start = System.nanoTime();
-		List<Outcome> outcomes = onGitHub.stream().map(speaker -> refresh(speaker, stats)).toList();
+		List<Outcome> outcomes = switch (mode) {
+			case ONE_AT_A_TIME -> onGitHub.stream().map(speaker -> refresh(speaker, stats)).toList();
+			case VIRTUAL_THREADS -> {
+				List<Future<Outcome>> futures;
+				try (ExecutorService executor = Executors.newVirtualThreadPerTaskExecutor()) {
+					futures = onGitHub.stream().map(speaker -> executor.submit(() -> refresh(speaker, stats))).toList();
+				}
+				yield futures.stream().map(Future::resultNow).toList();
+			}
+		};
 		Duration took = Duration.ofNanos(System.nanoTime() - start);
 		return new SyncResult(mode, onGitHub.size(), count(outcomes, Outcome.UPDATED), stats.calls() - onGitHub.size(),
 				count(outcomes, Outcome.FAILED), took, stats.peak());

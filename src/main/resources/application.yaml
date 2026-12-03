@@ -3,6 +3,9 @@ server:
 spring:
   application:
     name: yarradev
+  threads:
+    virtual:
+      enabled: true
   docker:
     compose:
       lifecycle-management: start-only

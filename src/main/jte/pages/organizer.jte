@@ -45,6 +45,11 @@
             <input type="hidden" name="mode" value="ONE_AT_A_TIME">
             <button class="btn btn-quiet" type="submit">One at a time</button>
         </form>
+        <form method="post" action="/organizer/github/refresh">
+            @template.tags.csrf()
+            <input type="hidden" name="mode" value="VIRTUAL_THREADS">
+            <button class="btn" type="submit">Virtual threads</button>
+        </form>
     </div>
     @if(sync != null)
         <p class="alert">${sync.mode().label()}: ${sync.speakers()} speakers, ${sync.updated()} updated, ${sync.retried()} retried, ${sync.failed()} failed, peak ${sync.peak()}, ${sync.tookLabel()}.</p>
