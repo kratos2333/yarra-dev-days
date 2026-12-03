@@ -12,6 +12,19 @@ spring:
         default-header:
           X-GitHub-Api-Version: 2022-11-28
         read-timeout: 5s
+  ai:
+    openai:
+      api-key: sk-test-not-real
+      chat:
+        model: gpt-6-luna
+        reasoning-effort: none
+    model:
+      embedding: none
+      image: none
+      audio:
+        speech: none
+        transcription: none
+      moderation: none
 management:
   tracing:
     export:

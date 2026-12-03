@@ -66,5 +66,6 @@ ${content}
         </span>
     </div>
 </footer>
+@template.tags.ask()
 </body>
 </html>
