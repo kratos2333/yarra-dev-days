@@ -1,6 +1,6 @@
 # Modules
 
-`main` is the finished app. The branches `03-start` through `17-end` are published so a lesson can be checked out by name. In this repository those branches match the finished tree: any of them runs the complete site. Each file here is the lesson (goal, what the module introduces, and an exercise). A separate half-built source tree per module is not published.
+`main` is the finished app. `NN-start` is the project before that module, and `NN-end` is the project after it. `NN-end` and the next module's `NN-start` are the same commit. Diff a lesson with `git diff 07-start 07-end`. Each snapshot compiles. `main` and `17-end` are the same finished tree (different commits).
 
 - [01 Course introduction](01.md)
 - [02 Modular starters](02.md)

@@ -73,7 +73,7 @@ Avatars are generated initials, not photographs.
 
 ## Modules
 
-`main` is the finished app. Branches `03-start` / `03-end` through `17-start` / `17-end` are published under those names. They match this finished tree, so checking one out still runs the whole site. The per-module lesson, including modules 01, 02, and 18 (which have no branch), is in [`modules/`](modules/README.md).
+`main` is the finished app. Branches `03-start` / `03-end` through `17-start` / `17-end` are progressive snapshots. `03-end` and `04-start` are the same commit, and the same pairing continues through `17-start` (which is `16-end`). Diff a lesson with `git diff 07-start 07-end`. Modules 01, 02, and 18 have no branch. Notes for every module are in [`modules/`](modules/README.md).
 
 Three ways code shows up, same idea as the course: short pieces you type to learn an API, larger features you review as a diff, and templates, CSS, and seed data that arrive finished.
 
